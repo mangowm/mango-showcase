@@ -94,3 +94,6 @@
   dotfiles: https://github.com/KueBrto/DotFiles
   tags: []
   added: '2026-11-29T04:35:11Z'
+- username: CheikhNaro
+  dotfiles: https://github.com/CheikhNaro/mangoDots
+  tags: [fedora, minimal, rofi, noctalia-shell, foot, fastfetch, monochrome]
